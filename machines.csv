@@ -1,0 +1,17 @@
+MachineID,PlantID,MachineType,InstallYear
+M001,P01,CNC Lathe,2018
+M002,P01,Stamping Press,2017
+M003,P01,Stamping Press,2015
+M004,P02,Assembly Line,2020
+M005,P02,CNC Lathe,2014
+M006,P02,CNC Lathe,2017
+M007,P03,Assembly Line,2014
+M008,P03,Assembly Line,2017
+M009,P03,Assembly Line,2020
+M010,P04,Welding Robot,2018
+M011,P04,CNC Lathe,2016
+M012,P04,Welding Robot,2019
+M013,P05,Stamping Press,2017
+M014,P05,Injection Molder,2015
+M015,P05,CNC Lathe,2020
+M016,P05,CNC Lathe,2019

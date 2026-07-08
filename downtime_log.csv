@@ -1,0 +1,259 @@
+DowntimeID,MachineID,PlantID,Date,Reason,DowntimeMinutes
+D0117,M008,P03,2026-01-01,Scheduled Maintenance,71
+D0255,M016,P05,2026-01-01,Scheduled Maintenance,41
+D0134,M009,P03,2026-01-01,Mechanical Failure,231
+D0184,M012,P04,2026-01-02,Power Outage,49
+D0104,M007,P03,2026-01-03,Mechanical Failure,207
+D0243,M016,P05,2026-01-04,Material Shortage,173
+D0138,M009,P03,2026-01-05,Mechanical Failure,204
+D0178,M011,P04,2026-01-06,Mechanical Failure,206
+D0057,M004,P02,2026-01-09,Mechanical Failure,163
+D0190,M012,P04,2026-01-09,Changeover/Setup,74
+D0018,M002,P01,2026-01-12,Changeover/Setup,51
+D0004,M001,P01,2026-01-12,Mechanical Failure,114
+D0240,M015,P05,2026-01-13,Scheduled Maintenance,60
+D0088,M006,P02,2026-01-13,Changeover/Setup,41
+D0216,M014,P05,2026-01-14,Changeover/Setup,63
+D0055,M004,P02,2026-01-15,Mechanical Failure,145
+D0143,M010,P04,2026-01-15,Material Shortage,74
+D0252,M016,P05,2026-01-16,Material Shortage,73
+D0187,M012,P04,2026-01-16,Mechanical Failure,163
+D0221,M014,P05,2026-01-16,Mechanical Failure,55
+D0176,M011,P04,2026-01-17,Operator Shortage,41
+D0061,M005,P02,2026-01-17,Mechanical Failure,100
+D0096,M007,P03,2026-01-17,Material Shortage,120
+D0017,M001,P01,2026-01-18,Mechanical Failure,128
+D0149,M010,P04,2026-01-18,Power Outage,54
+D0189,M012,P04,2026-01-18,Changeover/Setup,38
+D0192,M012,P04,2026-01-19,Changeover/Setup,60
+D0039,M003,P01,2026-01-19,Power Outage,56
+D0185,M012,P04,2026-01-19,Mechanical Failure,143
+D0236,M015,P05,2026-01-20,Mechanical Failure,112
+D0009,M001,P01,2026-01-21,Material Shortage,74
+D0146,M010,P04,2026-01-21,Power Outage,67
+D0022,M002,P01,2026-01-21,Mechanical Failure,62
+D0147,M010,P04,2026-01-22,Mechanical Failure,116
+D0244,M016,P05,2026-01-24,Material Shortage,84
+D0087,M006,P02,2026-01-24,Mechanical Failure,183
+D0209,M013,P05,2026-01-25,Power Outage,62
+D0208,M013,P05,2026-01-25,Operator Shortage,55
+D0239,M015,P05,2026-01-26,Changeover/Setup,43
+D0024,M002,P01,2026-01-26,Changeover/Setup,31
+D0220,M014,P05,2026-01-26,Mechanical Failure,183
+D0224,M014,P05,2026-01-28,Scheduled Maintenance,14
+D0122,M008,P03,2026-01-28,Material Shortage,109
+D0139,M009,P03,2026-01-29,Material Shortage,96
+D0089,M006,P02,2026-01-29,Scheduled Maintenance,117
+D0112,M008,P03,2026-01-29,Changeover/Setup,36
+D0106,M007,P03,2026-01-30,Power Outage,76
+D0173,M011,P04,2026-01-31,Mechanical Failure,118
+D0007,M001,P01,2026-02-01,Changeover/Setup,38
+D0151,M010,P04,2026-02-02,Changeover/Setup,50
+D0152,M010,P04,2026-02-02,Scheduled Maintenance,72
+D0200,M013,P05,2026-02-03,Scheduled Maintenance,54
+D0084,M006,P02,2026-02-05,Power Outage,101
+D0073,M005,P02,2026-02-05,Scheduled Maintenance,88
+D0230,M015,P05,2026-02-05,Mechanical Failure,159
+D0071,M005,P02,2026-02-06,Material Shortage,83
+D0129,M009,P03,2026-02-09,Operator Shortage,56
+D0090,M006,P02,2026-02-09,Material Shortage,98
+D0092,M006,P02,2026-02-10,Mechanical Failure,187
+D0115,M008,P03,2026-02-10,Scheduled Maintenance,41
+D0045,M003,P01,2026-02-11,Scheduled Maintenance,88
+D0131,M009,P03,2026-02-11,Material Shortage,70
+D0030,M002,P01,2026-02-11,Mechanical Failure,193
+D0156,M010,P04,2026-02-12,Scheduled Maintenance,34
+D0253,M016,P05,2026-02-12,Mechanical Failure,150
+D0246,M016,P05,2026-02-12,Power Outage,45
+D0042,M003,P01,2026-02-13,Mechanical Failure,119
+D0120,M008,P03,2026-02-15,Changeover/Setup,74
+D0232,M015,P05,2026-02-16,Material Shortage,111
+D0227,M014,P05,2026-02-18,Mechanical Failure,139
+D0207,M013,P05,2026-02-18,Scheduled Maintenance,91
+D0226,M014,P05,2026-02-19,Operator Shortage,55
+D0016,M001,P01,2026-02-19,Material Shortage,89
+D0128,M009,P03,2026-02-20,Mechanical Failure,202
+D0164,M011,P04,2026-02-21,Material Shortage,74
+D0033,M002,P01,2026-02-23,Power Outage,44
+D0198,M013,P05,2026-02-24,Material Shortage,144
+D0062,M005,P02,2026-02-24,Changeover/Setup,66
+D0065,M005,P02,2026-02-24,Material Shortage,151
+D0250,M016,P05,2026-02-24,Material Shortage,64
+D0161,M010,P04,2026-02-24,Material Shortage,87
+D0052,M004,P02,2026-02-26,Scheduled Maintenance,17
+D0183,M012,P04,2026-02-26,Operator Shortage,24
+D0083,M006,P02,2026-02-26,Material Shortage,120
+D0175,M011,P04,2026-02-27,Scheduled Maintenance,84
+D0181,M012,P04,2026-02-28,Mechanical Failure,202
+D0020,M002,P01,2026-02-28,Power Outage,91
+D0188,M012,P04,2026-02-28,Changeover/Setup,45
+D0056,M004,P02,2026-02-28,Changeover/Setup,38
+D0023,M002,P01,2026-03-01,Scheduled Maintenance,31
+D0245,M016,P05,2026-03-02,Material Shortage,123
+D0194,M012,P04,2026-03-02,Material Shortage,49
+D0142,M009,P03,2026-03-03,Changeover/Setup,45
+D0144,M010,P04,2026-03-03,Changeover/Setup,78
+D0044,M003,P01,2026-03-04,Power Outage,98
+D0204,M013,P05,2026-03-04,Material Shortage,104
+D0225,M014,P05,2026-03-05,Material Shortage,127
+D0074,M005,P02,2026-03-05,Mechanical Failure,264
+D0235,M015,P05,2026-03-05,Mechanical Failure,100
+D0174,M011,P04,2026-03-05,Scheduled Maintenance,64
+D0102,M007,P03,2026-03-06,Scheduled Maintenance,61
+D0118,M008,P03,2026-03-09,Mechanical Failure,77
+D0257,M016,P05,2026-03-09,Changeover/Setup,38
+D0003,M001,P01,2026-03-09,Mechanical Failure,111
+D0077,M006,P02,2026-03-09,Changeover/Setup,48
+D0157,M010,P04,2026-03-09,Material Shortage,146
+D0072,M005,P02,2026-03-09,Changeover/Setup,53
+D0109,M008,P03,2026-03-10,Power Outage,41
+D0060,M004,P02,2026-03-10,Mechanical Failure,139
+D0035,M003,P01,2026-03-10,Scheduled Maintenance,130
+D0048,M003,P01,2026-03-11,Material Shortage,82
+D0233,M015,P05,2026-03-13,Power Outage,120
+D0026,M002,P01,2026-03-13,Scheduled Maintenance,78
+D0195,M012,P04,2026-03-13,Changeover/Setup,14
+D0021,M002,P01,2026-03-16,Mechanical Failure,90
+D0113,M008,P03,2026-03-17,Mechanical Failure,119
+D0011,M001,P01,2026-03-17,Changeover/Setup,46
+D0124,M008,P03,2026-03-18,Mechanical Failure,58
+D0141,M009,P03,2026-03-20,Changeover/Setup,41
+D0165,M011,P04,2026-03-21,Mechanical Failure,199
+D0058,M004,P02,2026-03-22,Mechanical Failure,127
+D0064,M005,P02,2026-03-22,Power Outage,71
+D0136,M009,P03,2026-03-24,Material Shortage,91
+D0054,M004,P02,2026-03-25,Material Shortage,39
+D0191,M012,P04,2026-03-26,Changeover/Setup,43
+D0223,M014,P05,2026-03-28,Power Outage,74
+D0177,M011,P04,2026-03-28,Operator Shortage,38
+D0111,M008,P03,2026-03-29,Changeover/Setup,44
+D0001,M001,P01,2026-03-30,Mechanical Failure,153
+D0212,M013,P05,2026-04-01,Changeover/Setup,53
+D0032,M002,P01,2026-04-01,Changeover/Setup,30
+D0140,M009,P03,2026-04-03,Power Outage,127
+D0082,M006,P02,2026-04-03,Mechanical Failure,93
+D0014,M001,P01,2026-04-03,Mechanical Failure,186
+D0029,M002,P01,2026-04-04,Power Outage,33
+D0031,M002,P01,2026-04-05,Material Shortage,134
+D0130,M009,P03,2026-04-06,Changeover/Setup,71
+D0169,M011,P04,2026-04-06,Material Shortage,84
+D0008,M001,P01,2026-04-07,Material Shortage,70
+D0025,M002,P01,2026-04-08,Mechanical Failure,168
+D0047,M003,P01,2026-04-08,Material Shortage,86
+D0098,M007,P03,2026-04-08,Scheduled Maintenance,61
+D0254,M016,P05,2026-04-08,Changeover/Setup,59
+D0097,M007,P03,2026-04-09,Mechanical Failure,174
+D0256,M016,P05,2026-04-10,Changeover/Setup,44
+D0068,M005,P02,2026-04-12,Mechanical Failure,80
+D0059,M004,P02,2026-04-13,Mechanical Failure,156
+D0081,M006,P02,2026-04-13,Changeover/Setup,56
+D0166,M011,P04,2026-04-13,Scheduled Maintenance,34
+D0251,M016,P05,2026-04-13,Mechanical Failure,87
+D0222,M014,P05,2026-04-14,Material Shortage,143
+D0206,M013,P05,2026-04-15,Power Outage,68
+D0247,M016,P05,2026-04-15,Changeover/Setup,29
+D0214,M014,P05,2026-04-16,Scheduled Maintenance,53
+D0160,M010,P04,2026-04-19,Scheduled Maintenance,79
+D0213,M013,P05,2026-04-19,Changeover/Setup,31
+D0094,M006,P02,2026-04-19,Operator Shortage,62
+D0231,M015,P05,2026-04-19,Mechanical Failure,86
+D0079,M006,P02,2026-04-20,Mechanical Failure,148
+D0211,M013,P05,2026-04-21,Operator Shortage,26
+D0114,M008,P03,2026-04-22,Mechanical Failure,143
+D0170,M011,P04,2026-04-23,Mechanical Failure,179
+D0237,M015,P05,2026-04-24,Mechanical Failure,69
+D0229,M014,P05,2026-04-25,Material Shortage,94
+D0172,M011,P04,2026-04-26,Mechanical Failure,206
+D0027,M002,P01,2026-04-27,Scheduled Maintenance,55
+D0258,M016,P05,2026-04-27,Mechanical Failure,217
+D0116,M008,P03,2026-04-27,Changeover/Setup,39
+D0070,M005,P02,2026-04-28,Mechanical Failure,132
+D0005,M001,P01,2026-04-28,Material Shortage,10
+D0046,M003,P01,2026-04-29,Power Outage,74
+D0234,M015,P05,2026-04-29,Mechanical Failure,124
+D0100,M007,P03,2026-04-30,Operator Shortage,35
+D0215,M014,P05,2026-04-30,Changeover/Setup,47
+D0205,M013,P05,2026-05-02,Material Shortage,91
+D0154,M010,P04,2026-05-02,Scheduled Maintenance,45
+D0203,M013,P05,2026-05-02,Operator Shortage,54
+D0249,M016,P05,2026-05-04,Changeover/Setup,32
+D0148,M010,P04,2026-05-05,Material Shortage,101
+D0248,M016,P05,2026-05-05,Material Shortage,97
+D0197,M013,P05,2026-05-05,Power Outage,88
+D0137,M009,P03,2026-05-06,Material Shortage,146
+D0086,M006,P02,2026-05-07,Material Shortage,99
+D0067,M005,P02,2026-05-08,Changeover/Setup,55
+D0119,M008,P03,2026-05-09,Mechanical Failure,257
+D0126,M009,P03,2026-05-10,Mechanical Failure,124
+D0121,M008,P03,2026-05-10,Scheduled Maintenance,60
+D0085,M006,P02,2026-05-11,Changeover/Setup,31
+D0193,M012,P04,2026-05-12,Mechanical Failure,132
+D0171,M011,P04,2026-05-13,Mechanical Failure,170
+D0101,M007,P03,2026-05-16,Mechanical Failure,191
+D0133,M009,P03,2026-05-16,Mechanical Failure,128
+D0158,M010,P04,2026-05-16,Scheduled Maintenance,50
+D0150,M010,P04,2026-05-17,Scheduled Maintenance,52
+D0043,M003,P01,2026-05-17,Power Outage,82
+D0076,M005,P02,2026-05-18,Material Shortage,134
+D0108,M007,P03,2026-05-18,Changeover/Setup,45
+D0006,M001,P01,2026-05-18,Mechanical Failure,186
+D0228,M014,P05,2026-05-18,Mechanical Failure,179
+D0132,M009,P03,2026-05-19,Scheduled Maintenance,33
+D0242,M016,P05,2026-05-19,Mechanical Failure,109
+D0162,M010,P04,2026-05-19,Mechanical Failure,181
+D0199,M013,P05,2026-05-19,Operator Shortage,48
+D0238,M015,P05,2026-05-21,Material Shortage,88
+D0155,M010,P04,2026-05-21,Operator Shortage,18
+D0103,M007,P03,2026-05-22,Scheduled Maintenance,39
+D0010,M001,P01,2026-05-22,Changeover/Setup,54
+D0180,M012,P04,2026-05-22,Material Shortage,94
+D0051,M004,P02,2026-05-23,Operator Shortage,53
+D0075,M005,P02,2026-05-24,Mechanical Failure,69
+D0145,M010,P04,2026-05-26,Operator Shortage,57
+D0063,M005,P02,2026-05-26,Changeover/Setup,31
+D0201,M013,P05,2026-05-27,Operator Shortage,55
+D0202,M013,P05,2026-05-28,Material Shortage,58
+D0015,M001,P01,2026-05-28,Scheduled Maintenance,38
+D0078,M006,P02,2026-05-30,Mechanical Failure,181
+D0080,M006,P02,2026-05-30,Scheduled Maintenance,34
+D0182,M012,P04,2026-05-31,Changeover/Setup,57
+D0179,M012,P04,2026-05-31,Material Shortage,84
+D0099,M007,P03,2026-06-02,Changeover/Setup,48
+D0095,M006,P02,2026-06-02,Operator Shortage,42
+D0135,M009,P03,2026-06-03,Material Shortage,51
+D0002,M001,P01,2026-06-04,Scheduled Maintenance,81
+D0127,M009,P03,2026-06-05,Changeover/Setup,59
+D0040,M003,P01,2026-06-05,Scheduled Maintenance,28
+D0159,M010,P04,2026-06-05,Mechanical Failure,140
+D0013,M001,P01,2026-06-08,Mechanical Failure,110
+D0091,M006,P02,2026-06-10,Mechanical Failure,92
+D0123,M008,P03,2026-06-10,Scheduled Maintenance,50
+D0012,M001,P01,2026-06-10,Mechanical Failure,114
+D0186,M012,P04,2026-06-11,Operator Shortage,67
+D0041,M003,P01,2026-06-12,Mechanical Failure,129
+D0028,M002,P01,2026-06-12,Mechanical Failure,109
+D0049,M003,P01,2026-06-13,Scheduled Maintenance,10
+D0125,M009,P03,2026-06-13,Material Shortage,83
+D0110,M008,P03,2026-06-14,Mechanical Failure,66
+D0069,M005,P02,2026-06-14,Scheduled Maintenance,73
+D0219,M014,P05,2026-06-15,Scheduled Maintenance,91
+D0038,M003,P01,2026-06-15,Changeover/Setup,61
+D0168,M011,P04,2026-06-16,Changeover/Setup,44
+D0241,M015,P05,2026-06-16,Changeover/Setup,58
+D0066,M005,P02,2026-06-17,Mechanical Failure,182
+D0218,M014,P05,2026-06-17,Mechanical Failure,126
+D0210,M013,P05,2026-06-18,Mechanical Failure,61
+D0153,M010,P04,2026-06-18,Mechanical Failure,167
+D0019,M002,P01,2026-06-19,Changeover/Setup,48
+D0196,M013,P05,2026-06-21,Mechanical Failure,157
+D0034,M003,P01,2026-06-21,Changeover/Setup,43
+D0167,M011,P04,2026-06-21,Scheduled Maintenance,45
+D0217,M014,P05,2026-06-22,Power Outage,45
+D0107,M007,P03,2026-06-24,Changeover/Setup,67
+D0037,M003,P01,2026-06-24,Mechanical Failure,70
+D0105,M007,P03,2026-06-24,Scheduled Maintenance,66
+D0093,M006,P02,2026-06-24,Changeover/Setup,43
+D0053,M004,P02,2026-06-25,Material Shortage,94
+D0163,M010,P04,2026-06-26,Power Outage,63
+D0050,M004,P02,2026-06-26,Material Shortage,106
+D0036,M003,P01,2026-06-29,Material Shortage,64

@@ -1,0 +1,6 @@
+PlantID,PlantName,Region,Capacity_UnitsPerDay
+P01,Durgapur Forge Unit,East,1200
+P02,Pune Machining Unit,West,1500
+P03,Chennai Assembly Unit,South,1100
+P04,Gurugram Precision Unit,North,900
+P05,Jamshedpur Casting Unit,East,1300
