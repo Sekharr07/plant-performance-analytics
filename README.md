@@ -1,5 +1,7 @@
 # Plant Performance & On-Time Delivery Optimization
 
+![dashboard](dashboard.png)
+
 **Business case study** identifying the root cause of delivery delays across a 5-plant manufacturing network, using SQL for analysis and a Power BI-ready dataset for visualization.
 
 ## Problem
